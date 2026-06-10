@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(236, 235, 235);
+}
+
+.container {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 100px;
+    border-radius: 10px;
+}
+
+.login {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgb(197, 195, 195);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(131, 131, 131, 0.2);
+    height: 65vh;
+    width: 50vw;
+    line-height: 25px;
+    background-color: white;
+    padding: 25px;
+}
+
+p:empty {
+    display: none;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form input {
+    padding: 10px;
+}
+
+.passwordlabel {
+    padding-top: 20px;
+}
+
+.checkboxlabel {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.loginbutton {
+    padding: 10px;
+    margin-bottom: 20px;
+    width: 200px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(0, 179, 255);
+}
+
+.loginbutton:hover {
+    background-color: rgb(0, 144, 206);
+    cursor: pointer;
+}
+
+a:visited,
+a:hover,
+a:active {
+    color: rgb(0, 95, 124);
+    text-decoration: none;
+}
